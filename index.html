@@ -3,10 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="rps.js"></script>
+    <link rel="stylesheet" href="style.css">
     <title>Document</title>
 </head>
 <body>
+    <div id="header">
+        <div id="header-text">
+            <h1>Let's play Rock, Paper, Scisscors!</h1>
+        </div>
 
+        <div id="header-buttons">
+            <button id="btnRock">Rock</button>
+            <button id="btnPaper">Paper</button>
+            <button id="btnScissors">Scissors</button>
+        </div>
+    </div>
+
+    <div id="results">
+        <div id="resultsAlert">
+            <p id="resultsTextMessage"></p>
+        </div>
+
+        <div id="score">
+            <div id="humanScore">
+                <h1>Player Score</h1>
+                <p id="hscore"></p>
+            </div>
+            <div id="computerScore">
+                <h1>Computer Score</h1>
+                <p id="cscore"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="rps.js"></script>
 </body>
 </html>
